@@ -1,0 +1,9 @@
+{"format":"slideshow","trend":"exactly-what-to-say","slides":[
+ {"kind":"hook","title":"Property managers: when a vendor shows up and their COI expired last month, here's exactly what to say.","body":"(year-end edition. a lot of policies flip Dec 31.)"},
+ {"kind":"myth","myth_label":"Don't say","fact_label":"Say","myth":"\"Eh, you've done work here before. Go ahead.\"","fact":"\"Before you start, I need a current certificate. Can your agent send it over this morning?\""},
+ {"kind":"myth","myth_label":"Don't say","fact_label":"Say","myth":"\"Just get it to me whenever.\"","fact":"\"Have your agent email it to me directly, with us listed the way the contract asks.\""},
+ {"kind":"myth","myth_label":"Don't say","fact_label":"Say","myth":"\"I'll remember to check yours in January.\"","fact":"\"What's your new policy date? I'm writing it down right now.\""},
+ {"kind":"statement","label":"the quiet part","title":"Then check every vendor whose policy ends Dec 31.","body":"Plumber, HVAC, snow removal, cleaners. Before the holidays, not after."},
+ {"kind":"cta","title":"Or let the dates check themselves.","body":"CertTrack tracks vendor COIs, licenses and permits and alerts you before they expire.","button":"Link in bio"},
+ {"kind":"statement","label":"save this","title":"For the next 7:45 AM \"we're here to start\" text.","body":"Which vendor always sends it last?"}
+]}
