@@ -1,0 +1,41 @@
+{
+ "format": "slideshow",
+ "trend": "day-1-survival-story",
+ "slides": [
+  {
+   "kind": "hook",
+   "title": "Day 1. You're the new office manager at a dental practice.",
+   "body": "nobody told you where the renewal dates live."
+  },
+  {
+   "kind": "statement",
+   "title": "Day 2.",
+   "body": "You find a binder labeled \"LICENSES.\" The newest page is from 2023."
+  },
+  {
+   "kind": "statement",
+   "title": "Day 4.",
+   "body": "Someone mentions the whole team's CPR cards were done \"around last winter.\" Nobody knows the exact month."
+  },
+  {
+   "kind": "statement",
+   "title": "Day 7.",
+   "body": "The X-ray registration certificate is on the wall. You squint at the date. You squint harder."
+  },
+  {
+   "kind": "statement",
+   "title": "Day 10.",
+   "body": "The hygienist asks if you got the reminder about her license renewal. There was no reminder."
+  },
+  {
+   "kind": "statement",
+   "title": "Day 12.",
+   "body": "The malpractice renewal email has been sitting in the old manager's inbox since October."
+  },
+  {
+   "kind": "statement",
+   "title": "Day 15. You open a blank spreadsheet...",
+   "body": "what happens next? (save this if day 1 is coming for you.)"
+  }
+ ]
+}
