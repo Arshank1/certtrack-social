@@ -1,0 +1,7 @@
+{"format":"quiz","mood":"playful","theme":"paper","seed":583,"music":"library","cta":false,
+ "title":"Plumbers & electricians: 3 questions before *January*",
+ "questions":[
+  {"q":"GC wants your COI for a January job. Your policy ends Dec 31. Send today's?","options":["Sure, it's valid today","Send the renewed one"],"answer":1,"why":"A certificate that ends before the job starts usually gets sent back."},
+  {"q":"Your license renewal needs class hours. When do you book them?","options":["The week it's due","Months ahead"],"answer":1,"why":"Classes fill up. The deadline doesn't move."},
+  {"q":"New hire's certification card expires in March. Who tracks it?","options":["They will","You do"],"answer":1,"why":"It's their card, but it's your jobsite."}
+ ]}
