@@ -1225,5 +1225,27 @@
   ],
   "seconds": 24.7,
   "brand": "certtrack"
+ },
+ {
+  "date": "2026-11-30-0752",
+  "postiz_id": "cmx3g7g8d0443l607ahe5k7wc",
+  "format": "slideshow",
+  "mood": "auto",
+  "theme": "navy",
+  "track": "auto",
+  "trend": "advent-to-do-list",
+  "cta": "none",
+  "topic": "Small business December admin advent calendar: Dec 1 list licenses/permits/policies expiring before March, Dec 2 find renewal portal logins, Dec 3 check COI date before a client asks, Dec 4 card on file for auto-renewals, Dec 5 holiday hire certifications, Dec 6 every date in one place (cookie reward); 18 more doors, save this",
+  "angle": "checklist",
+  "industry": "general",
+  "hook": "small business admin advent calendar",
+  "caption": "One tiny admin task a day until the holidays. Way better than doing all of it on Dec 30.",
+  "hashtags": [
+   "#smallbusiness",
+   "#smallbusinesstips",
+   "#officemanager",
+   "#businessowner"
+  ],
+  "brand": "certtrack"
  }
 ]
