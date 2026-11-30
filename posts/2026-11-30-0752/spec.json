@@ -1,0 +1,14 @@
+{
+ "format": "slideshow",
+ "trend": "advent-to-do-list",
+ "slides": [
+  {"kind": "hook", "title": "small business admin advent calendar", "body": "open one door a day. no chocolate, sorry."},
+  {"kind": "statement", "title": "Dec 1", "body": "list every license, permit and policy that expires before March."},
+  {"kind": "statement", "title": "Dec 2", "body": "find the login for each renewal portal. write down where it lives. (not on a sticky note.)"},
+  {"kind": "statement", "title": "Dec 3", "body": "check the date on your insurance certificate before a client asks for the new one."},
+  {"kind": "statement", "title": "Dec 4", "body": "check the card on file for anything that auto-renews. cards expire too."},
+  {"kind": "statement", "title": "Dec 5", "body": "holiday hires: note any certification the job needs, and when it expires."},
+  {"kind": "statement", "title": "Dec 6", "body": "put every date in one place. reward: one cookie."},
+  {"kind": "statement", "title": "18 more doors to go.", "body": "(save this and open the next one tomorrow.)"}
+ ]
+}
