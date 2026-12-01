@@ -1269,5 +1269,28 @@
    "#officelife"
   ],
   "brand": "certtrack"
+ },
+ {
+  "date": "2026-11-30-1753",
+  "postiz_id": "cmx41t0e90fvklp070gqfv9pa",
+  "format": "alerts",
+  "mood": "tense",
+  "theme": "amber",
+  "track": "synth",
+  "trend": "this-is-your-sign",
+  "cta": "none",
+  "topic": "Auto repair shop after close: check what expires Dec 31 - city business license (form in), garage liability policy renews Jan 1 (agent has right email), lift inspection booked; payoff cars fixed paperwork also fixed",
+  "angle": "trend",
+  "industry": "auto repair",
+  "hook": "this is your sign to check what your auto shop has expiring Dec 31",
+  "caption": "auto shop owners, this is the sign. check what renews Dec 31 before the shop gets busy.",
+  "hashtags": [
+   "#businessowner",
+   "#smallbusinesstips",
+   "#autorepair",
+   "#mechaniclife"
+  ],
+  "seconds": 11.2,
+  "brand": "certtrack"
  }
 ]
