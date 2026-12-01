@@ -1,0 +1,31 @@
+{
+ "format": "alerts",
+ "mood": "tense",
+ "theme": "amber",
+ "seed": 617,
+ "music": "synth",
+ "trend": "this-is-your-sign",
+ "hook": "this is your sign to check what your auto shop has expiring *Dec 31*",
+ "clock": "5:58",
+ "date": "Monday, November 30",
+ "setup": "Last car's out. Bay door's down. One *check*.",
+ "alerts": [
+  {
+   "title": "City business license",
+   "body": "Renews Dec 31. Form is already in.",
+   "when": "now"
+  },
+  {
+   "title": "Garage liability policy",
+   "body": "Renews Jan 1. Agent has the right email now.",
+   "when": "now"
+  },
+  {
+   "title": "Lift inspection",
+   "body": "Last one was... 'a while' ago. Now it's booked.",
+   "when": "now"
+  }
+ ],
+ "payoff": "Cars: fixed. Paperwork: *also fixed*.",
+ "cta": false
+}

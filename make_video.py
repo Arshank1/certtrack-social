@@ -506,7 +506,7 @@ def build_alerts(spec, bpm):
             d.text((SL + 30, yy + 76), a["title"], font=nt, fill=INK)
             text_block(d, bl, nb, SL + 30, yy + 128, (60, 64, 76), 8)
             y += h + 20
-        if t > 1.6 + len(alerts) * gap + 0.2:
+        if t > 1.6 + len(alerts) * gap + 0.2 and y <= SB - 70:  # skip the tagline if alerts reach it
             d.text((SL, SB - 60), "this is the whole point", font=font("SemiBold", 38), fill=AMBER)
         brand_badge(img, d, True)
     sfx = [(1.6 + i * gap, "ding") for i in range(len(alerts))]
