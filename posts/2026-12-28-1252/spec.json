@@ -1,0 +1,33 @@
+{
+ "format": "kinetic",
+ "mood": "confident",
+ "theme": "paper",
+ "seed": 431,
+ "music": "library",
+ "track": "7338118640749365249",
+ "trend": "joke-resolutions",
+ "hook": "realistic 2027 resolutions for small fleet owners",
+ "lines": [
+  {
+   "label": "Small fleet owners",
+   "text": "Realistic *2027* resolutions"
+  },
+  {
+   "label": "Resolution 1",
+   "text": "Actually open the *renewal notice*"
+  },
+  {
+   "label": "Resolution 2",
+   "text": "Stop saying his medical card is good till *spring*"
+  },
+  {
+   "label": "Resolution 3",
+   "text": "Every truck's dates in *one place*"
+  },
+  {
+   "label": "Ok that one's real",
+   "text": "Which one are you *keeping?*"
+  }
+ ],
+ "cta": false
+}
