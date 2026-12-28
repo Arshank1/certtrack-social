@@ -1,0 +1,12 @@
+{
+ "format": "slideshow",
+ "trend": "ins-and-outs-2027",
+ "slides": [
+  {"kind": "hook", "title": "salon owner ins and outs for 2027", "body": "(the paperwork edition. sorry.)"},
+  {"kind": "myth", "myth_label": "OUT", "fact_label": "IN", "myth": "Every stylist's license expiration date living in one person's head.", "fact": "Every license date in one place the whole front desk can see."},
+  {"kind": "myth", "myth_label": "OUT", "fact_label": "IN", "myth": "Finding out the salon license lapsed when the inspector walks in.", "fact": "A reminder months ahead, while there's still time to renew."},
+  {"kind": "myth", "myth_label": "OUT", "fact_label": "IN", "myth": "'insurance_FINAL_final(2).pdf' on the front desk computer.", "fact": "A file name a human can actually find. Liability policy 2027."},
+  {"kind": "myth", "myth_label": "OUT", "fact_label": "IN", "myth": "Assuming the booth renter's license is current because they said so.", "fact": "Asking for the date when they sign on, and writing it down."},
+  {"kind": "statement", "title": "what's on your out list?", "body": "save this for your January reset."}
+ ]
+}
