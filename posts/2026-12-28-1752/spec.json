@@ -1,0 +1,12 @@
+{
+ "format": "slideshow",
+ "trend": "wish-for-2027",
+ "slides": [
+  {"kind": "hook", "title": "property managers, what's your wish for 2027?", "body": "(be honest.)"},
+  {"kind": "statement", "title": "a vacation.", "body": "a real one. phone off."},
+  {"kind": "statement", "title": "no. bigger.", "body": ""},
+  {"kind": "statement", "title": "a whole year where every vendor's COI is current before they show up.", "body": "not \"I'll send it tomorrow.\" current."},
+  {"kind": "statement", "title": "and nobody finds an expired elevator or fire inspection certificate on the wall.", "body": "(the dream is small. the relief is huge.)"},
+  {"kind": "cta", "title": "manifesting it. also setting reminders.", "body": "CertTrack tracks vendor COIs, permits and inspection dates and alerts you before they expire.", "button": "Link in bio"}
+ ]
+}

@@ -1359,5 +1359,27 @@
   ],
   "seconds": 21.6,
   "brand": "certtrack"
+ },
+ {
+  "date": "2026-12-28-1752",
+  "postiz_id": "unpublished-channels-disabled",
+  "format": "slideshow",
+  "mood": "auto",
+  "theme": "navy",
+  "track": "auto",
+  "trend": "wish-for-2027",
+  "cta": "product",
+  "topic": "Property managers wish for 2027: a vacation, no bigger, a whole year where every vendor COI is current before they show up, nobody finds an expired elevator or fire inspection certificate on the wall; cta manifesting it also setting reminders",
+  "angle": "trend",
+  "industry": "property management",
+  "hook": "property managers, whats your wish for 2027?",
+  "caption": "property managers, my 2027 wish is very small and very specific.",
+  "hashtags": [
+   "#propertymanagement",
+   "#officemanager",
+   "#businessowner",
+   "#smallbusinesstips"
+  ],
+  "brand": "certtrack"
  }
 ]
