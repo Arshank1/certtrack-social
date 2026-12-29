@@ -1,0 +1,21 @@
+{
+ "format": "texts",
+ "mood": "playful",
+ "theme": "dark",
+ "seed": 286,
+ "music": "synth",
+ "trend": "this-is-your-sign",
+ "hook": "cleaning company owners, this is your *sign*",
+ "contact": "Facilities - Harbor Point Offices",
+ "messages": [
+  {"from": "them", "text": "happy almost new year!"},
+  {"from": "them", "text": "updating our 2027 vendor files. can you send your current insurance certificate?"},
+  {"from": "me", "text": "sure, sending it now"},
+  {"from": "me", "text": "...it says it expires 12/31"},
+  {"from": "them", "text": "12/31 of which year"},
+  {"from": "me", "text": "of this week"},
+  {"from": "them", "text": "this is your sign"}
+ ],
+ "punchline": "Check the date *before* the client does.",
+ "cta": false
+}
