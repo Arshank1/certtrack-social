@@ -1,0 +1,15 @@
+{
+ "format": "quiz",
+ "mood": "upbeat",
+ "theme": "navy",
+ "seed": 642,
+ "music": "synth",
+ "trend": "this-or-that",
+ "hook": "Gym owners: January rush is coming. *This or that?*",
+ "title": "Gym owners: January rush is coming. *This or that?*",
+ "questions": [
+  {"q": "Your trainers' CPR cards: check them...", "options": ["The week before Jan 1", "When someone collapses"], "answer": 0, "why": "New members show up in January. So should current certifications."},
+  {"q": "Your liability policy renews Jan 1. You...", "options": ["Assume it auto-renewed", "Confirm the new dates"], "answer": 1, "why": "Auto-renew only works if the card on file and the notice email still work."}
+ ],
+ "cta": false
+}
