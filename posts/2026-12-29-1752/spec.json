@@ -1,0 +1,18 @@
+{
+ "format": "countdown",
+ "mood": "upbeat",
+ "theme": "amber",
+ "seed": 517,
+ "music": "library",
+ "track": "7075908388312139777",
+ "trend": "none",
+ "hook": "Contractors: 4 dates to check before your *first job* of 2027",
+ "title": "Contractors: 4 dates to check before your *first job* of 2027",
+ "items": [
+  {"title": "Your liability policy", "body": "If it renews Jan 1, every GC will want the new COI."},
+  {"title": "Workers' comp certificate", "body": "Many sites won't let your crew on without a current one."},
+  {"title": "Your contractor license", "body": "Renewal date, any CE hours, and the bond that goes with it."},
+  {"title": "Truck registrations", "body": "The work truck counts too. Check every plate."}
+ ],
+ "cta": false
+}
