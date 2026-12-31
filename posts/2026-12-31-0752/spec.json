@@ -1,0 +1,43 @@
+{
+ "format": "texts",
+ "mood": "tense",
+ "theme": "paper",
+ "seed": 417,
+ "music": "library",
+ "track": "7316670019470985217",
+ "trend": "while-theyre-out-partying",
+ "hook": "food truck owners on new year's eve *btw*",
+ "contact": "Jess",
+ "messages": [
+  {
+   "from": "them",
+   "text": "you coming tonight??"
+  },
+  {
+   "from": "them",
+   "text": "what are you even doing"
+  },
+  {
+   "from": "me",
+   "text": "checking what expires in january"
+  },
+  {
+   "from": "them",
+   "text": "it's new year's eve"
+  },
+  {
+   "from": "me",
+   "text": "the truck's vendor permit doesn't know that"
+  },
+  {
+   "from": "me",
+   "text": "ok insurance renews jan 3. fire extinguisher tag too. both on the list"
+  },
+  {
+   "from": "them",
+   "text": "you're so weird. bring chips"
+  }
+ ],
+ "punchline": "While they're out partying: every *date* in one place.",
+ "cta": false
+}

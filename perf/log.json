@@ -1403,5 +1403,28 @@
    "#medicaloffice"
   ],
   "brand": "certtrack"
+ },
+ {
+  "date": "2026-12-31-0752",
+  "postiz_id": "unpublished-channels-disabled",
+  "format": "texts",
+  "mood": "tense",
+  "theme": "paper",
+  "track": "7316670019470985217",
+  "trend": "while-theyre-out-partying",
+  "cta": "none",
+  "topic": "Food truck owner texting a friend on New Years Eve: checking what expires in January, vendor permit doesnt know its a holiday, insurance renews Jan 3, fire extinguisher tag, both on the list; friend says bring chips; punchline every date in one place",
+  "angle": "trend",
+  "industry": "food trucks",
+  "hook": "food truck owners on new years eve btw",
+  "caption": "9pm on new years eve and Im reading permit dates",
+  "hashtags": [
+   "#smallbusiness",
+   "#foodtruck",
+   "#smallbusinesstips",
+   "#restaurantowner"
+  ],
+  "seconds": 20.5,
+  "brand": "certtrack"
  }
 ]
