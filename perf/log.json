@@ -1426,5 +1426,27 @@
   ],
   "seconds": 20.5,
   "brand": "certtrack"
+ },
+ {
+  "date": "2027-01-01-0752",
+  "postiz_id": "unpublished-channels-disabled",
+  "format": "slideshow",
+  "mood": "auto",
+  "theme": "navy",
+  "track": "auto",
+  "trend": "in-my-hood-except-me",
+  "cta": "product",
+  "topic": "Landscapers on New Years Day, in this town everybody is relaxed about January renewals except me: business license just renews, COI somewhere in email vs a named folder, trailer registration found at a traffic stop vs sticker checked in December, pesticide applicator license good for a while vs knowing month and CE hours; payoff be the weird one in your town; product line in caption",
+  "angle": "trend",
+  "industry": "landscaping",
+  "hook": "in this town every landscaper is relaxed about january renewals. except me.",
+  "caption": "landscapers, everybody is relaxed about renewals until the inspector isnt.",
+  "hashtags": [
+   "#smallbusiness",
+   "#businessowner",
+   "#landscapingbusiness",
+   "#lawncare"
+  ],
+  "brand": "certtrack"
  }
 ]
