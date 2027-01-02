@@ -1,0 +1,21 @@
+{
+ "format": "quiz",
+ "mood": "upbeat",
+ "theme": "dark",
+ "seed": 583,
+ "music": "synth",
+ "trend": "this-or-that",
+ "hook": "cleaning business owners: *this or that*",
+ "title": "Cleaning business owners: *this or that?*",
+ "questions": [
+  {"q": "A new client wants your insurance certificate before the first clean. Would you rather:",
+   "options": ["Send it in 2 minutes", "Dig through 4 years of email"],
+   "answer": 0,
+   "why": "Keep the current one named and findable."},
+  {"q": "Your business license renewal letter shows up. Would you rather:",
+   "options": ["Put the date on the calendar today", "Put the letter somewhere safe"],
+   "answer": 0,
+   "why": "Somewhere safe is where renewal letters go to disappear."}
+ ],
+ "cta": false
+}

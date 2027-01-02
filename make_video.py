@@ -444,7 +444,7 @@ def build_quiz(spec, bpm):
                 p = ease_back((t - ts) / 0.25)
                 ol = wrap(opt, of, SR_ - SL - 140)
                 h = len(ol) * (of.size + 8) + 50
-                fill, txt = T["card"], INK
+                fill, txt = T["card"], (PAPER if theme == "dark" else INK)
                 if t >= reveal_at:
                     if oi == q["answer"]: fill, txt = GREEN, (255, 255, 255)
                     else: fill = mix(T["card"], T["bg"], 0.55)
